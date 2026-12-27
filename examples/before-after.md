@@ -42,3 +42,46 @@ Finish gate: 1 accent hue, 0 gradients, 0 nested cards, 0 invented stats.
 Agent guesses spacing, states, breakpoints, empty state. Review becomes a list of corrections; next screen repeats them.
 
 **After:** Screenshot + tokens + closed component list + named states + responsive rules, written as checkable decisions. Agent restates the spec, flags 2 unspecified items before coding, builds, then verification: token audit 0 hard-coded values, state walk screenshotted, diff classified. Corrections written back into the spec.
+
+## ui-vocabulary
+
+**Before:** "Make the modal smoother and more premium."
+Agent adds a 450ms bounce and a blur. Next prompt, a different guess.
+
+**After:** "Ease-out, 220ms, scale 0.95→1 plus fade, interruptible, no bounce — this is a tool."
+Same result every time, in every codebase, because the words carry the numbers.
+
+## prototyping-variants
+
+**Before:** One dashboard mockup, three rounds of "make the logo bigger" feedback, no decision.
+
+**After:** Safe grid vs. bold single-number vs. dense table, same data, scored on clarity, task speed (taps counted), and edge cases.
+Merged outcome: safe layout, bold hero number, dense table — chosen by criteria, not volume.
+
+## mobile-native-feel
+
+**Before:** 32px icon buttons, footer cut off by browser chrome (`100vh`), iOS zooms on every input, sheet scrolls the page behind it.
+
+**After:** 44px hit areas, `dvh` layout, 16px input text, safe-area padding, scroll contained in the sheet.
+Same screens; the phone stops feeling like an afterthought.
+
+## break-your-ui
+
+**Before:** Settings page ships with sample data. First real user: 40-character name overlaps the toggle, avatar loads late and pushes Save under their thumb.
+
+**After:** Hostile-content pass plus throttled shift hunt: truncation with escape, reserved avatar space, skeleton matching final size.
+CLS 0.24 → 0.02, zero shift on tappable elements.
+
+## learn-taste
+
+**Before:** "Less spacing" corrected in four separate sessions; every new screen starts sparse again.
+
+**After:** One rule in `TASTE.md`: "Product screens are dense: group gap 24px, item gap 8px. Why: users scan 50+ rows daily."
+Agent cites the rule on delivery; the correction never needs repeating.
+
+## ui-research
+
+**Before:** Team debates a command palette from memory for a week; agent builds the average of three half-remembered products. Keyboard path breaks on escape, empty state says "No results" with no recovery, focus never returns to the trigger.
+
+**After:** Five references compared on the same axes (states, keyboard, touch, motion, copy, edge cases), one from outside the category, one open-source implementation read in source. Claims labeled observed vs inferred.
+One recommendation, with a "deliberately skipping" line — and the edge cases were known before the first line of code.
