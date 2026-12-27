@@ -16,6 +16,12 @@ Maintained by [The Futech](https://www.instagram.com/dfutech) — practical desi
 | [`ui-motion`](skills/ui-motion/SKILL.md) | When to animate, easing/duration tables, interruptible transitions, reduced motion | Motion feels slow, bouncy, or decorative |
 | [`design-tokens-for-agents`](skills/design-tokens-for-agents/SKILL.md) | Token naming, semantic layers, and dark-mode mapping an agent can resolve without guessing | Dark mode breaks, or a rebrand touches 200 files |
 | [`design-to-code-handoff`](skills/design-to-code-handoff/SKILL.md) | A spec format an agent can execute, plus a verification loop that proves it did | You are sending screenshots and hoping |
+| [`ui-vocabulary`](skills/ui-vocabulary/SKILL.md) | Precise words for motion and behavior, so prompts stop being wishes | Feedback says "smoother" and the output guesses differently every time |
+| [`prototyping-variants`](skills/prototyping-variants/SKILL.md) | Three deliberate variants compared against stated criteria | The team is debating options in the abstract |
+| [`mobile-native-feel`](skills/mobile-native-feel/SKILL.md) | Touch targets, safe areas, sheets, scroll and input behavior that feel native | The mobile web app feels like a shrunk desktop page |
+| [`break-your-ui`](skills/break-your-ui/SKILL.md) | Hostile-content stress tests plus layout-shift (CLS) hunting | It only looks right with perfect sample data, or the page jumps while loading |
+| [`learn-taste`](skills/learn-taste/SKILL.md) | Turn repeated corrections into durable rules agents follow next session | You keep giving the same feedback every time |
+| [`ui-research`](skills/ui-research/SKILL.md) | Compare how strong products solve a UI problem, label the evidence, recommend one fitted pattern | You are about to invent a component the industry already debugged |
 
 Each skill is a single `SKILL.md` file: rules, checklists, good/bad examples, and a finish gate. No dependencies, no scripts to run, no accounts.
 
@@ -85,7 +91,7 @@ These skills are original writing, distilled from principles in work we admire a
 - [ThinkUI](https://thinkui.xyz) — real-product UI references and anti-slop thinking for coding agents
 - [Anti UI Slop / UIZZE](https://uizze.com) — design contracts and finish gates
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx — art direction instead of defaults
-- [Emil Design Engineering](https://github.com/emilkowalski/skills) by Emil Kowalski — motion and micro-interaction craft
+- [Emil Design Engineering](https://github.com/emilkowalski/skills) and [AI Skills for UI](https://aiforui.dev/skills) by Emil Kowalski — motion and micro-interaction craft
 - [Vercel Web Design Guidelines](https://github.com/vercel-labs/agent-skills) — accessibility and interface rules at scale
 - [Impeccable](https://impeccable.style) — typography, color, and anti-pattern references
 - [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) by Jakub Krehel — the polish details
